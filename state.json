@@ -1,6 +1,6 @@
 {
-  "sessions": 5,
-  "last_topic": "Residues",
+  "sessions": 6,
+  "last_topic": "Linear ODE systems",
   "pending": null,
   "items": {
     "w1q1": {
@@ -68,9 +68,14 @@
       ]
     },
     "w2q2": {
-      "last": "2026-11-16",
-      "stability": 10.0,
-      "history": []
+      "last": "2026-12-23",
+      "stability": 22.0,
+      "history": [
+        {
+          "date": "2026-12-23",
+          "rating": "fine"
+        }
+      ]
     },
     "w2q3": {
       "last": "2026-11-16",
