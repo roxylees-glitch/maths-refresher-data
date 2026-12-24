@@ -1,6 +1,6 @@
 {
-  "sessions": 10,
-  "last_topic": "Residues",
+  "sessions": 11,
+  "last_topic": "Gaussian integrals and Laplace method",
   "pending": null,
   "items": {
     "w1q1": {
@@ -131,9 +131,14 @@
       "history": []
     },
     "w3q1": {
-      "last": "2026-11-23",
-      "stability": 10.0,
-      "history": []
+      "last": "2026-12-24",
+      "stability": 5.0,
+      "history": [
+        {
+          "date": "2026-12-24",
+          "rating": "blank"
+        }
+      ]
     },
     "w3q2": {
       "last": "2026-11-23",
@@ -314,6 +319,57 @@
           "rating": "blank"
         }
       ]
+    },
+    "w7q1": {
+      "last": "2026-12-24",
+      "stability": 10.0,
+      "history": []
+    },
+    "w7q2": {
+      "last": "2026-12-24",
+      "stability": 10.0,
+      "history": []
+    },
+    "w7q3": {
+      "last": "2026-12-24",
+      "stability": 10.0,
+      "history": []
+    },
+    "w7q4": {
+      "last": "2026-12-24",
+      "stability": 10.0,
+      "history": []
+    },
+    "w7q5": {
+      "last": "2026-12-24",
+      "stability": 10.0,
+      "history": []
+    },
+    "w7q6": {
+      "last": "2026-12-24",
+      "stability": 10.0,
+      "history": []
+    },
+    "w8q1": {
+      "last": "2026-12-24",
+      "stability": 10.0,
+      "history": []
+    },
+    "w8q2": {
+      "last": "2026-12-24",
+      "stability": 10.0,
+      "history": []
+    },
+    "w9q1": {
+      "last": "2026-12-24",
+      "stability": 10.0,
+      "history": []
+    },
+    "w9q2": {
+      "last": "2026-12-24",
+      "stability": 10.0,
+      "history": []
     }
-  }
+  },
+  "last_week": 3
 }
