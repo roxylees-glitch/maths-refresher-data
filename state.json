@@ -1,6 +1,6 @@
 {
-  "sessions": 8,
-  "last_topic": "Linear ODE systems",
+  "sessions": 9,
+  "last_topic": "Least squares geometry",
   "pending": null,
   "items": {
     "w1q1": {
@@ -86,9 +86,14 @@
       ]
     },
     "w2q3": {
-      "last": "2026-11-16",
-      "stability": 10.0,
-      "history": []
+      "last": "2026-12-24",
+      "stability": 5.0,
+      "history": [
+        {
+          "date": "2026-12-24",
+          "rating": "blank"
+        }
+      ]
     },
     "w2q4": {
       "last": "2026-11-16",
