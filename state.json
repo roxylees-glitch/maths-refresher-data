@@ -1,6 +1,6 @@
 {
-  "sessions": 7,
-  "last_topic": "Fourier transforms",
+  "sessions": 8,
+  "last_topic": "Linear ODE systems",
   "pending": null,
   "items": {
     "w1q1": {
@@ -62,12 +62,16 @@
       ]
     },
     "w2q1": {
-      "last": "2026-12-19",
-      "stability": 13.0,
+      "last": "2026-12-24",
+      "stability": 28.6,
       "history": [
         {
           "date": "2026-12-19",
           "rating": "struggled"
+        },
+        {
+          "date": "2026-12-24",
+          "rating": "fine"
         }
       ]
     },
