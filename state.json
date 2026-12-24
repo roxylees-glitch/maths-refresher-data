@@ -1,6 +1,6 @@
 {
-  "sessions": 9,
-  "last_topic": "Least squares geometry",
+  "sessions": 10,
+  "last_topic": "Residues",
   "pending": null,
   "items": {
     "w1q1": {
@@ -9,9 +9,14 @@
       "history": []
     },
     "w1q2": {
-      "last": "2026-12-11",
-      "stability": 14.0,
-      "history": []
+      "last": "2026-12-24",
+      "stability": 30.800000000000004,
+      "history": [
+        {
+          "date": "2026-12-24",
+          "rating": "fine"
+        }
+      ]
     },
     "w1q3": {
       "last": "2026-12-11",
