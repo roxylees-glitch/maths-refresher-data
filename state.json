@@ -1,6 +1,6 @@
 {
-  "sessions": 11,
-  "last_topic": "Gaussian integrals and Laplace method",
+  "sessions": 12,
+  "last_topic": "Eigenvalues and eigenvectors",
   "pending": null,
   "items": {
     "w1q1": {
@@ -101,9 +101,14 @@
       ]
     },
     "w2q4": {
-      "last": "2026-11-16",
-      "stability": 10.0,
-      "history": []
+      "last": "2026-12-25",
+      "stability": 5.0,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "rating": "blank"
+        }
+      ]
     },
     "w2q5": {
       "last": "2026-11-16",
@@ -371,5 +376,5 @@
       "history": []
     }
   },
-  "last_week": 3
+  "last_week": 2
 }
