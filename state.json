@@ -1,6 +1,6 @@
 {
-  "sessions": 12,
-  "last_topic": "Eigenvalues and eigenvectors",
+  "sessions": 13,
+  "last_topic": "Laplace method",
   "pending": null,
   "items": {
     "w1q1": {
@@ -146,9 +146,14 @@
       ]
     },
     "w3q2": {
-      "last": "2026-11-23",
-      "stability": 10.0,
-      "history": []
+      "last": "2026-12-26",
+      "stability": 5.0,
+      "history": [
+        {
+          "date": "2026-12-26",
+          "rating": "blank"
+        }
+      ]
     },
     "w3q3": {
       "last": "2026-11-23",
@@ -182,7 +187,7 @@
     },
     "w3q9": {
       "last": "2026-11-23",
-      "stability": 10.0,
+      "stability": 7.5,
       "history": []
     },
     "w3q10": {
@@ -376,5 +381,5 @@
       "history": []
     }
   },
-  "last_week": 2
+  "last_week": 3
 }
