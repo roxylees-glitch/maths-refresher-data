@@ -1,6 +1,6 @@
 {
-  "sessions": 13,
-  "last_topic": "Laplace method",
+  "sessions": 14,
+  "last_topic": "Moment generating functions",
   "pending": null,
   "items": {
     "w1q1": {
@@ -196,9 +196,14 @@
       "history": []
     },
     "w4q1": {
-      "last": "2026-11-30",
-      "stability": 10.0,
-      "history": []
+      "last": "2026-12-28",
+      "stability": 11.5,
+      "history": [
+        {
+          "date": "2026-12-28",
+          "rating": "struggled"
+        }
+      ]
     },
     "w4q2": {
       "last": "2026-11-30",
@@ -381,5 +386,5 @@
       "history": []
     }
   },
-  "last_week": 3
+  "last_week": 4
 }
