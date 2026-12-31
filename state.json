@@ -1,6 +1,6 @@
 {
-  "sessions": 16,
-  "last_topic": "Hermitian matrices",
+  "sessions": 17,
+  "last_topic": "Maximum entropy for continuous variables",
   "pending": null,
   "items": {
     "w1q1": {
@@ -336,12 +336,16 @@
       "history": []
     },
     "w6q7": {
-      "last": "2026-12-18",
-      "stability": 5.0,
+      "last": "2026-12-31",
+      "stability": 5.75,
       "history": [
         {
           "date": "2026-12-18",
           "rating": "blank"
+        },
+        {
+          "date": "2026-12-31",
+          "rating": "struggled"
         }
       ]
     },
@@ -396,5 +400,5 @@
       "history": []
     }
   },
-  "last_week": 2
+  "last_week": 6
 }
