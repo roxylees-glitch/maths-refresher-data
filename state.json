@@ -1,6 +1,6 @@
 {
-  "sessions": 15,
-  "last_topic": "Laplace method",
+  "sessions": 16,
+  "last_topic": "Hermitian matrices",
   "pending": null,
   "items": {
     "w1q1": {
@@ -111,9 +111,14 @@
       ]
     },
     "w2q5": {
-      "last": "2026-11-16",
-      "stability": 10.0,
-      "history": []
+      "last": "2026-12-31",
+      "stability": 5.0,
+      "history": [
+        {
+          "date": "2026-12-31",
+          "rating": "blank"
+        }
+      ]
     },
     "w2q6": {
       "last": "2026-11-16",
@@ -391,5 +396,5 @@
       "history": []
     }
   },
-  "last_week": 3
+  "last_week": 2
 }
