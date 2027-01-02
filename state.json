@@ -1,6 +1,6 @@
 {
-  "sessions": 18,
-  "last_topic": "Basic probability",
+  "sessions": 19,
+  "last_topic": "Linear ODE systems",
   "pending": null,
   "items": {
     "w1q1": {
@@ -68,7 +68,7 @@
     },
     "w2q1": {
       "last": "2026-12-24",
-      "stability": 28.6,
+      "stability": 21.450000000000003,
       "history": [
         {
           "date": "2026-12-19",
@@ -81,12 +81,16 @@
       ]
     },
     "w2q2": {
-      "last": "2026-12-23",
-      "stability": 22.0,
+      "last": "2027-01-02",
+      "stability": 11.0,
       "history": [
         {
           "date": "2026-12-23",
           "rating": "fine"
+        },
+        {
+          "date": "2027-01-02",
+          "rating": "blank"
         }
       ]
     },
@@ -127,17 +131,17 @@
     },
     "w2q7": {
       "last": "2026-11-16",
-      "stability": 10.0,
+      "stability": 7.5,
       "history": []
     },
     "w2q8": {
       "last": "2026-11-16",
-      "stability": 10.0,
+      "stability": 7.5,
       "history": []
     },
     "w2q9": {
       "last": "2026-11-16",
-      "stability": 10.0,
+      "stability": 7.5,
       "history": []
     },
     "w3q1": {
@@ -405,5 +409,5 @@
       "history": []
     }
   },
-  "last_week": 3
+  "last_week": 2
 }
