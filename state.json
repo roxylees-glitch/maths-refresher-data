@@ -1,6 +1,6 @@
 {
-  "sessions": 17,
-  "last_topic": "Maximum entropy for continuous variables",
+  "sessions": 18,
+  "last_topic": "Basic probability",
   "pending": null,
   "items": {
     "w1q1": {
@@ -161,9 +161,14 @@
       ]
     },
     "w3q3": {
-      "last": "2026-11-23",
-      "stability": 10.0,
-      "history": []
+      "last": "2027-01-02",
+      "stability": 15.0,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "rating": "fine"
+        }
+      ]
     },
     "w3q4": {
       "last": "2026-11-23",
@@ -400,5 +405,5 @@
       "history": []
     }
   },
-  "last_week": 6
+  "last_week": 3
 }
